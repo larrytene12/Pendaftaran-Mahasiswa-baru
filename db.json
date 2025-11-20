@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "id": 1, "name": "Larry", "role": "Admin" },
+    { "id": 2, "name": "Ray", "role": "User" }
+  ],
+  "products": [
+    { "id": 1, "name": "Laptop", "price": 15000000 },
+    { "id": 2, "name": "Mouse", "price": 200000 }
+  ]
+}
